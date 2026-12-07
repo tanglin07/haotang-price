@@ -1,46 +1,46 @@
 {
-  "fetchDate": "2026-12-06",
-  "updatedAt": "2026-12-06T20:25:04+08:00",
+  "fetchDate": "2026-12-07",
+  "updatedAt": "2026-12-07T12:18:51+08:00",
   "inputs": {
     "lme": 2842,
-    "usd": 33.07,
-    "cny": 4.981,
-    "baotai": 17600
+    "usd": 33.045,
+    "cny": 4.972,
+    "baotai": 17300
   },
   "sources": {
     "lme": "westmetall",
     "fx": "bot-csv",
-    "baotai": "baotai-jina"
+    "baotai": "baotai"
   },
   "items": [
     {
       "name": "鋁骨",
-      "buy": 89.29,
-      "quote": 84.29,
+      "buy": 89.22,
+      "quote": 84.22,
       "flag": null
     },
     {
       "name": "濁鋁骨",
-      "buy": 75,
-      "quote": 70,
+      "buy": 74.94,
+      "quote": 69.94,
       "flag": null
     },
     {
       "name": "6頭鋁屑",
-      "buy": 61.09,
-      "quote": 56.09,
+      "buy": 61.04,
+      "quote": 56.04,
       "flag": null
     },
     {
       "name": "混合鋁屑",
-      "buy": 54.51,
-      "quote": 49.51,
+      "buy": 54.47,
+      "quote": 49.47,
       "flag": null
     },
     {
       "name": "生鋁屑",
-      "buy": 59.43,
-      "quote": 54.43,
+      "buy": 58.11,
+      "quote": 53.11,
       "flag": null
     }
   ],
