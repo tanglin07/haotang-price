@@ -1,10 +1,10 @@
 {
   "fetchDate": "2026-12-23",
-  "updatedAt": "2026-12-23T15:22:01+08:00",
+  "updatedAt": "2026-12-23T18:41:59+08:00",
   "inputs": {
     "lme": 2695.5,
-    "usd": 33.155,
-    "cny": 4.957,
+    "usd": 33.17,
+    "cny": 4.964,
     "baotai": 15300
   },
   "sources": {
@@ -15,32 +15,32 @@
   "items": [
     {
       "name": "鋁骨",
-      "buy": 84.9,
-      "quote": 79.9,
+      "buy": 84.94,
+      "quote": 79.94,
       "flag": null
     },
     {
       "name": "濁鋁骨",
-      "buy": 71.32,
-      "quote": 66.32,
+      "buy": 71.35,
+      "quote": 66.35,
       "flag": null
     },
     {
       "name": "6頭鋁屑",
-      "buy": 58.09,
-      "quote": 53.09,
+      "buy": 58.12,
+      "quote": 53.12,
       "flag": null
     },
     {
       "name": "混合鋁屑",
-      "buy": 51.83,
-      "quote": 46.83,
+      "buy": 51.86,
+      "quote": 46.86,
       "flag": null
     },
     {
       "name": "生鋁屑",
-      "buy": 49.97,
-      "quote": 44.97,
+      "buy": 50.06,
+      "quote": 45.06,
       "flag": null
     }
   ],
