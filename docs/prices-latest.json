@@ -1,11 +1,11 @@
 {
-  "fetchDate": "2026-12-24",
-  "updatedAt": "2026-12-24T18:49:30+08:00",
+  "fetchDate": "2026-12-25",
+  "updatedAt": "2026-12-25T11:11:47+08:00",
   "inputs": {
     "lme": 2669,
     "usd": 33.115,
-    "cny": 4.974,
-    "baotai": 15200
+    "cny": 4.977,
+    "baotai": 14800
   },
   "sources": {
     "lme": "westmetall",
@@ -39,8 +39,8 @@
     },
     {
       "name": "生鋁屑",
-      "buy": 49.78,
-      "quote": 44.78,
+      "buy": 48.23,
+      "quote": 43.23,
       "flag": null
     }
   ],
